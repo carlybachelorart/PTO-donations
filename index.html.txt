@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support Our Preschool PTO</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      background: #fff8ec;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background: #ffcc70;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 2.4em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .donate-btn {
+      display: inline-block;
+      background: #ff6f61;
+      color: white;
+      padding: 18px 30px;
+      font-size: 1.3em;
+      border-radius: 12px;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+    .donate-btn:hover {
+      background: #ff4f40;
+    }
+    .box {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      margin: 20px 0;
+    }
+    footer {
+      background: #ffe2b3;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>💛 Support Our Preschool PTO 💛</h1>
+  <p>Together, we make learning brighter, happier, and more fun!</p>
+</header>
+
+<section>
+  <div class="box">
+    <h2>Why Donate?</h2>
+    <p>
+      Our Parent-Teacher Organization helps fund classroom supplies, special
+      activities, playground improvements, and unforgettable experiences for
+      our preschoolers.
+    </p>
+    <p>
+      Every contribution—big or small—directly supports our children and teachers.
+    </p>
+  </div>
+
+  <div class="box">
+    <h2>Make a Donation</h2>
+    <p>
+      Click below to support our school community.
+    </p>
+
+    <!-- Replace this link later with PayPal, Stripe, or Square -->
+    <a href="#" class="donate-btn">Donate ❤️</a>
+
+    <p style="margin-top:15px; font-size:0.9em;">
+      (Secure online payment coming soon)
+    </p>
+  </div>
+
+  <div class="box">
+    <h2>Thank You!</h2>
+    <p>
+      Your generosity helps create joyful learning moments and lasting memories
+      for our preschool families.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>
+    © 2026 Preschool PTO • A volunteer-run organization
+  </p>
+</footer>
+
+</body>
+</html>
